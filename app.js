@@ -1,7 +1,9 @@
-console.log("Halo!");
+/* basic conditionals if workshop */
+console.log(`Halo Whirled!`);
 
 let age = 2;
 let legalDrivingAge = 17;
+let movieRating = "PG";
 
 if (age > legalDrivingAge) {
   console.log("You're old enough to drive!");
@@ -11,7 +13,7 @@ if (age > legalDrivingAge) {
   console.log("You can't drive yet!");
 }
 
-let movieRating = "PG";
+
 
 if (age > 17) {
   console.log("You can watch any movie!");
