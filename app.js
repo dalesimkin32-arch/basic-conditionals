@@ -1,3 +1,5 @@
+console.log("Halo!");
+
 let age = 2;
 let legalDrivingAge = 17;
 
